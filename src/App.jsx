@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from "react";
 import "./App.css";
 
-const UNLOCK_DATE = new Date("2026-12-10T00:00:00+05:30");
+const UNLOCK_DATE = new Date("2026-12-09T00:00:00+05:30");
 
 function createSparkles() {
   return Array.from({ length: 65 }, (_, i) => ({
