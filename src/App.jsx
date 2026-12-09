@@ -147,7 +147,7 @@ Love you! Have the best birthday! ❤️
 
             <div className="video-wrapper">
               <video
-                src="/surprise.mov"
+                src={`${import.meta.env.BASE_URL}birthday.mov`}
                 controls
                 playsInline
                 preload="auto"
